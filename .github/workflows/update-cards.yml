@@ -31,10 +31,18 @@ jobs:
           path: profile/top-langs.svg
           token: ${{ secrets.STATS_TOKEN }}
 
+      - name: Refresh README image URLs when cards change
+        run: |
+          stats_hash="$(sha256sum profile/stats.svg | cut -d ' ' -f1)"
+          langs_hash="$(sha256sum profile/top-langs.svg | cut -d ' ' -f1)"
+          sed -i -E "s#(profile/stats\\.svg\\?v=)[^\"]+#\\1${stats_hash}#" README.md
+          sed -i -E "s#(profile/top-langs\\.svg\\?v=)[^\"]+#\\1${langs_hash}#" README.md
+
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git commit -m "Update README cards" || exit 0
+          git add README.md profile/*.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Update README cards"
           git push
