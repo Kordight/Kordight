@@ -5,13 +5,13 @@
 <h1 align="center">
   <div style="display:flex; justify-content: center;">
     <img 
-      src="./profile/stats.svg?v=d1b2e0fe36b8c7f680fd7e8e6c44c63b1b4b6028f00d42badda5f4e918143ce8"
+      src="./profile/stats.svg?v=00d0caf5701fc5ff329083727a0707b6b863664fe6cc6515921149a1075eb05d"
       alt="Kordight GitHub Stats" 
       style="height: 150px;"
     >
     <a href="https://github.com/Kordight">
       <img 
-        src="./profile/top-langs.svg?v=559e4deddf0a246b4bf94a927cca5149ca913aa42310eaf6b5d3a9bc515868ac"
+        src="./profile/top-langs.svg?v=c08eea25eb64e6d515cb8ebfc9447bf441f6b852cd4168f73608e03158ec5d56"
         alt="Top Langs" 
         style="height:150px;"
       >
