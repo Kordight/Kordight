@@ -11,7 +11,7 @@
     >
     <a href="https://github.com/Kordight">
       <img 
-        src="./profile/top-langs.svg?v=5d1cf7f728202d2af9e31b593f626552b49a89e53a82d2bdcec8795fe03804ce"
+        src="./profile/top-langs.svg?v=559e4deddf0a246b4bf94a927cca5149ca913aa42310eaf6b5d3a9bc515868ac"
         alt="Top Langs" 
         style="height:150px;"
       >
