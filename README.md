@@ -5,7 +5,7 @@
 <h1 align="center">
   <div style="display:flex; justify-content: center;">
     <img 
-      src="./profile/stats.svg?v=50f18d544186f58e3f77ad056c18fc55363284fe9027a6f2a072a46245a8e162"
+      src="./profile/stats.svg?v=a18bd0335c7a2ec6b01e73fa22ea27ec5010094395583688cc5981209ee9540d"
       alt="Kordight GitHub Stats" 
       style="height: 150px;"
     >
